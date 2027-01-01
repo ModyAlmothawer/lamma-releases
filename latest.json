@@ -1,7 +1,7 @@
 {
-  "versionCode": 77,
-  "versionName": "3.9.0",
-  "url": "https://github.com/ModyAlmothawer/lamma-releases/raw/main/lamma-3.9.0.apk",
-  "sha256": "ec708263c8a9fca25ea74b77c02d5db1151717d07ece5069a0800b5e1dcf9b81",
-  "notes": "3.9.0: full English mode for every screen and every game, same Arabic as before."
+  "versionCode": 78,
+  "versionName": "3.9.1",
+  "url": "https://github.com/ModyAlmothawer/lamma-releases/raw/main/lamma-3.9.1.apk",
+  "sha256": "e109b0379a738ce86479b23f60d7a7c2c81d8c342254aa5e5150eb8eb1453a38",
+  "size": 1105512
 }
