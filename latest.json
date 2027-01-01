@@ -1,1 +1,7 @@
-{"versionCode":73,"versionName":"3.8.1","url":"https://github.com/ModyAlmothawer/lamma-releases/raw/main/lamma-3.8.1.apk","sha256":"94c93095cb9681f02bb276679e3bb076aa271e8a7438deee389eb602c19cacc6","notes":"شاشة التعديل بشتيمة DARK وزرار تحميل، وزرار «ابعتها لأصحابك»"}
+{
+  "versionCode": 76,
+  "versionName": "3.8.4",
+  "url": "https://github.com/ModyAlmothawer/lamma-releases/raw/main/lamma-3.8.4.apk",
+  "sha256": "a613f69af740eb8730e32b4221ceeff5662e44ebfb3d226abc397a4ab336e0b6",
+  "notes": "3.8.4: fullscreen, cleaner home, 12 new game logos, new tampered-screen wording."
+}
